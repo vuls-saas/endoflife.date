@@ -13,6 +13,7 @@ eoasColumn: Active Support
 eolColumn: Critical Support
 
 identifiers:
+  - purl: pkg:github/dbt-labs/dbt-core
   - repology: dbt-core
   - cpe: cpe:2.3:a:getdbt:dbt_core
 
