@@ -12,6 +12,18 @@ versionCommand: java -version
 releasePolicyLink: https://www.ibm.com/support/pages/node/6451203
 eolColumn: End of Service (EOS)
 
+identifiers:
+  - purl: pkg:github/ibmruntimes/semeru8-binaries
+  - purl: pkg:github/ibmruntimes/semeru11-binaries
+  - purl: pkg:github/ibmruntimes/semeru17-binaries
+  - purl: pkg:github/ibmruntimes/semeru21-binaries
+  - purl: pkg:github/ibmruntimes/semeru22-binaries
+  - purl: pkg:github/ibmruntimes/semeru23-binaries
+  - purl: pkg:github/ibmruntimes/semeru24-binaries
+  - purl: pkg:github/ibmruntimes/semeru25-binaries
+  - purl: pkg:github/ibmruntimes/semeru26-binaries
+  - purl: pkg:github/ibmruntimes/semeru27-binaries
+
 # There is one repository for each major release (except for 15 and 16).
 auto:
   methods:
@@ -62,14 +74,15 @@ auto:
         releaseCycle: "IBM Semeru Runtimes version"
         eol: "EoA2"
 
+# When adding a new release, do not forget to update the identifiers and auto configuration.
 # For LTS releases, EOL dates can be found on https://www.ibm.com/support/pages/node/6451203.
 # For non-LTS releases, EOL dates is the release date plus 6 months.
 releases:
   - releaseCycle: "27"
     releaseDate: 2026-09-16
     eol: 2027-03-31
-    latest: "27.0.1.0"
-    latestReleaseDate: 2026-10-29
+    latest: "27.0.1.10"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "26"
     releaseDate: 2026-03-18
@@ -81,8 +94,8 @@ releases:
     lts: true
     releaseDate: 2025-09-25
     eol: 2033-09-30
-    latest: "25.0.5.0"
-    latestReleaseDate: 2026-10-28
+    latest: "25.0.5.10"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "24"
     releaseDate: 2025-03-31
@@ -106,29 +119,29 @@ releases:
     lts: true
     releaseDate: 2023-09-22
     eol: 2031-09-30
-    latest: "21.0.13.0"
-    latestReleaseDate: 2026-10-28
+    latest: "21.0.13.10"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "17"
     lts: true
     releaseDate: 2021-12-09
     eol: 2029-01-31
-    latest: "17.0.21.0"
-    latestReleaseDate: 2026-10-28
+    latest: "17.0.21.10"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "11"
     lts: true
     releaseDate: 2021-09-16
     eol: 2027-10-31
-    latest: "11.0.33.0"
-    latestReleaseDate: 2026-11-04
+    latest: "11.0.33.10"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "8"
     lts: true
     releaseDate: 2021-09-16
     eol: 2032-12-31
-    latest: "8.0.512.0"
-    latestReleaseDate: 2026-11-04
+    latest: "8.0.514.0"
+    latestReleaseDate: 2026-12-17
 
 ---
 

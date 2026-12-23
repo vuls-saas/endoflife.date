@@ -10,6 +10,8 @@ eolColumn: OSS Support
 eoesColumn: Commercial Support
 
 identifiers:
+  - purl: pkg:github/centreon/centreon
+  - purl: pkg:github/centreon/centreon-archived
   - cpe: cpe:2.3:a:centreon:centreon
 
 auto:
@@ -32,8 +34,8 @@ releases:
     releaseDate: 2026-10-20
     eol: 2029-10-31
     eoes: 2029-10-31
-    latest: "26.10.2"
-    latestReleaseDate: 2026-12-02
+    latest: "26.10.3"
+    latestReleaseDate: 2026-12-17
     link: https://docs.centreon.com/docs/releases/centreon-os/
 
   - releaseCycle: "25.10"

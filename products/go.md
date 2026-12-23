@@ -20,8 +20,7 @@ identifiers:
   - purl: pkg:docker/cimg/go
   - purl: pkg:docker/bitnami/golang
   - purl: pkg:brew/go
-  - cpe: cpe:2.3:a:golang:go
-
+  - purl: pkg:github/golang/go
   # - purl: pkg:snap/go
   - cpe: cpe:2.3:a:golang:go
 
