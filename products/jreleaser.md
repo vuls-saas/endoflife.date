@@ -20,8 +20,6 @@ identifiers:
   - purl: pkg:docker/jreleaser/jreleaser-slim
   - purl: pkg:docker/jreleaser/jreleaser-ubi
   - purl: pkg:maven/org.jreleaser/jreleaser
-  - purl: pkg:rpm/fedora/jreleaser
-  - purl: pkg:scoop/jreleaser
   - purl: pkg:winget/JReleaser.jreleaser
 
 auto:
@@ -33,8 +31,8 @@ releases:
     releaseDate: 2022-04-10
     eol: false
     eoas: false
-    latest: "1.27.0"
-    latestReleaseDate: 2026-10-31
+    latest: "1.28.0"
+    latestReleaseDate: 2026-12-31
 
   - releaseCycle: "0"
     releaseDate: 2021-04-10
